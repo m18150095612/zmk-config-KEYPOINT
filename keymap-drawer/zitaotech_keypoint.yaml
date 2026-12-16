@@ -14,7 +14,7 @@ layers:
   - P
   - DEVICE
   - {t: '`', h: LEFT WIN}
-  - A
+  - {t: A, h: LEFT WIN}
   - S
   - D
   - F
@@ -28,9 +28,9 @@ layers:
   - {t: ;, h: LEFT WIN}
   - Ctl+LEFT ALT
   - LSHFT
-  - Z
-  - X
-  - C
+  - {t: Z, h: LSHIFT}
+  - {t: X, h: LALT}
+  - {t: C, h: LCTRL}
   - V
   - B
   - PG DN
@@ -41,7 +41,7 @@ layers:
   - M
   - {t: ',', h: LCTRL}
   - {t: ., h: LEFT ALT}
-  - LEFT SHIFT
+  - {t: TAB, h: LEFT SHIFT}
   - Sft+LALT
   - Ctl+LEFT SHIFT
   - {t: ESCAPE, h: LCTRL}
@@ -49,7 +49,7 @@ layers:
   - MUTE
   - {t: SPACE, h: NUM_NAV}
   - {t: ENTER, h: FN_NAV}
-  - DEVICE
+  - {t: ESCAPE, h: DEVICE}
   - DEVICE
   - {t: ENTER, h: FN_NAV}
   - {t: SPACE, h: NUM_NAV}
@@ -135,7 +135,7 @@ layers:
   - F12
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - '&mmv MOVE_LEFT'
+  - BACKSPACE
   - '&mmv MOVE_DOWN'
   - '&mmv MOVE_UP'
   - '&mmv MOVE_RIGHT'
