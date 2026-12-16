@@ -4,26 +4,26 @@ layers:
   - {t: TAB, h: Ctl+Sft+LALT}
   - Q
   - W
-  - E
+  - {t: E, h: Ctl+LEFT SHIFT}
   - R
   - T
   - Y
   - U
-  - I
+  - {t: I, h: Ctl+LEFT SHIFT}
   - O
   - P
   - DEVICE
   - {t: '`', h: LEFT WIN}
   - {t: A, h: LEFT WIN}
   - S
-  - {t: D, h: Ctl+LEFT SHIFT}
+  - D
   - F
   - G
   - '&mkp LCLK'
   - '&mkp LCLK'
   - H
   - J
-  - {t: K, h: Ctl+LEFT SHIFT}
+  - K
   - L
   - {t: ;, h: LEFT WIN}
   - Ctl+LEFT ALT
