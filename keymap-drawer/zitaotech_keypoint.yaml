@@ -82,7 +82,7 @@ layers:
   - DOWN
   - UP ARROW
   - RIGHT
-  - {t: ▽, type: trans}
+  - {t: '`', h: LEFT WIN}
   - {t: ▽, type: trans}
   - ','
   - KP DOT
