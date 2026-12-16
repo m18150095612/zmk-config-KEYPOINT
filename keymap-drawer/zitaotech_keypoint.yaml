@@ -16,14 +16,14 @@ layers:
   - {t: '`', h: LEFT WIN}
   - {t: A, h: LEFT WIN}
   - S
-  - D
+  - {t: D, h: Ctl+LEFT SHIFT}
   - F
   - G
   - '&mkp LCLK'
   - '&mkp LCLK'
   - H
   - J
-  - K
+  - {t: K, h: Ctl+LEFT SHIFT}
   - L
   - {t: ;, h: LEFT WIN}
   - Ctl+LEFT ALT
@@ -98,7 +98,7 @@ layers:
   - {t: ▽, type: trans}
   - '['
   - ']'
-  - {t: \, h: LEFT SHIFT}
+  - {t: APPLICATION, h: LEFT SHIFT}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
