@@ -196,8 +196,8 @@
             sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN &inc_dec_kp C_VOL_UP C_VOL_DN>;
         };
 
-        NUM_NAV {
-            display-name = "NUM_NAV";
+        NUM {
+            display-name = "NUM";
             bindings = <
 &trans     &kp SLASH         &kp NUMBER_9  &kp NUMBER_8  &kp NUMBER_7  &kp MINUS     &trans     &trans     &trans    &trans    &trans        &trans
 &kp BSLH   &kp SINGLE_QUOTE  &kp N6        &kp NUMBER_5  &kp N4        &kp EQUAL     &mkp RCLK  &mkp RCLK  &kp LEFT  &kp DOWN  &kp UP_ARROW  &kp RIGHT  &mt LEFT_WIN GRAVE  &trans
@@ -211,7 +211,7 @@
             display-name = "FN";
             bindings = <
 &kp CAPS  &kp F1   &kp F2    &kp F3          &kp F4          &kp F5       &kp F6  &msc SCRL_UP  &kp F8          &mkp MB1        &kp F10       &trans
-&kp F11   &kp END  &kp HOME  &msc SCRL_DOWN  &kp PAGE_DOWN   &kp F12      &trans  &trans        &mmv MOVE_LEFT  &mmv MOVE_DOWN  &mmv MOVE_UP  &mmv MOVE_RIGHT  &trans    &trans
+&kp F11   &kp END  &kp HOME  &msc SCRL_DOWN  &kp PAGE_DOWN   &kp F12      &trans  &trans        &kp BACKSPACE   &mmv MOVE_DOWN  &mmv MOVE_UP  &mmv MOVE_RIGHT  &trans    &trans
 &trans    &trans   &trans    &kp LC(INSERT)  &kp LS(INSERT)  &kp PAGE_UP  &trans  &trans        &trans          &trans          &trans        &trans           &trans    &trans  &trans  &trans
 &trans    &trans   &trans    &trans          &trans          &trans       &trans  &trans        &trans          &trans          &trans        &trans           &mkp MB2  &trans
             >;
