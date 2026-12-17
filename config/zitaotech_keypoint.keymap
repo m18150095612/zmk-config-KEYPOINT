@@ -133,9 +133,16 @@
             layers = <0>;
         };
 
-        combo_sf_backspace {
-            key-positions = <14 16>;
+        combo_f_space_backspace {
+            key-positions = <16 46>;
             bindings = <&kp BACKSPACE>;
+            timeout-ms = <35>;
+            layers = <0>;
+        };
+
+        combo_f_enter_lshift {
+            key-positions = <16 47>;
+            bindings = <&kp LSHIFT>;
             timeout-ms = <35>;
             layers = <0>;
         };
@@ -182,8 +189,8 @@
         DEVICE {
             display-name = "DEVICE";
             bindings = <
-&trans  &trans  &trans  &trans  &BOT  &trans  &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &BOT  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
 &trans  &trans  &trans  &trans  &trans  &trans  &trans  &out OUT_TOG  &td_bt_clear  &bt BT_DISC 1  &trans  &trans  &trans  &trans  &trans  &trans
 &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
             >;
