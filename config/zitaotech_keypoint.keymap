@@ -123,6 +123,17 @@
         };
     };
 
+    combos {
+        compatible = "zmk,combos";
+
+        combo_df_esc {
+            key-positions = <15 16>;
+            bindings = <&kp ESCAPE>;
+            timeout-ms = <35>;
+            layers = <0>;
+        };
+    };
+
     keymap {
         compatible = "zmk,keymap";
 
