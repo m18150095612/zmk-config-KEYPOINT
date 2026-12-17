@@ -171,13 +171,6 @@
             layers = <0>;
         };
 
-        combo_comma_w_ctrl_backspace {
-            key-positions = <38 2>;
-            bindings = <&kp LC(BACKSPACE)>;
-            timeout-ms = <35>;
-            layers = <0>;
-        };
-
         combo_a_s_space_esc {
             key-positions = <13 14 46>;
             bindings = <&kp ESCAPE>;
