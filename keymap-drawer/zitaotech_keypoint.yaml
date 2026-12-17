@@ -176,7 +176,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - '&bootloader'
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -204,7 +204,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - '&bootloader'
+  - {t: ▽, type: trans}
   - OUT TOG
   - '&td_bt_clear'
   - {t: BT DISC, h: '1'}
@@ -231,4 +231,7 @@ layers:
 combos:
 - p: [15, 16]
   k: ESCAPE
+  l: [BASE]
+- p: [14, 16]
+  k: BACKSPACE
   l: [BASE]
