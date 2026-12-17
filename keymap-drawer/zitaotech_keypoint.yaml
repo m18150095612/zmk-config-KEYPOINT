@@ -232,9 +232,6 @@ combos:
 - p: [29, 46]
   k: BACKSPACE
   l: [BASE]
-- p: [38, 2]
-  k: Ctl+BACKSPACE
-  l: [BASE]
 - p: [13, 14, 46]
   k: ESCAPE
   l: [BASE]
