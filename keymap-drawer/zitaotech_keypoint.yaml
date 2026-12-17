@@ -228,3 +228,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
+combos:
+- p: [15, 16]
+  k: ESCAPE
+  l: [BASE]
