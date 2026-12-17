@@ -229,9 +229,6 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
 combos:
-- p: [29, 20]
-  k: BACKSPACE
-  l: [BASE]
 - p: [29, 46]
   k: BACKSPACE
   l: [BASE]
@@ -241,6 +238,6 @@ combos:
 - p: [27, 46]
   k: LSHIFT
   l: [BASE]
-- p: [14, 46]
+- p: [13, 14, 46]
   k: ESCAPE
   l: [BASE]

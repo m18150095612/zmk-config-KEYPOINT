@@ -397,16 +397,10 @@ path.combo {
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 </g>
 <g class="combo combopos-0">
-<path d="M378,119 l-163,19" class="combo"/>
-<path d="M378,119 l163,-19" class="combo"/>
-<rect rx="6" ry="6" x="364" y="106" width="28" height="26" class="combo"/>
-<text x="378" y="119" class="combo tap"><tspan style="font-size: 78%">BACKSPACE</tspan></text>
-</g>
-<g class="combo combopos-1">
 <rect rx="6" ry="6" x="210" y="158" width="28" height="26" class="combo"/>
 <text x="224" y="171" class="combo tap"><tspan style="font-size: 78%">BACKSPACE</tspan></text>
 </g>
-<g class="combo combopos-2">
+<g class="combo combopos-1">
 <path d="M406,87 l248,49" class="combo"/>
 <path d="M406,87 l-248,-49" class="combo"/>
 <rect rx="6" ry="6" x="392" y="74" width="28" height="26" class="combo"/>
@@ -414,17 +408,17 @@ path.combo {
 <tspan x="406" dy="-0.6em" style="font-size: 78%">Ctl+</tspan><tspan x="406" dy="1.2em" style="font-size: 78%">BACKSPACE</tspan>
 </text>
 </g>
-<g class="combo combopos-3">
+<g class="combo combopos-2">
 <path d="M168,183 l-66,-16" class="combo"/>
 <path d="M168,183 l66,16" class="combo"/>
 <rect rx="6" ry="6" x="154" y="170" width="28" height="26" class="combo"/>
 <text x="168" y="183" class="combo tap">LSHIFT</text>
 </g>
-<g class="combo combopos-4">
-<path d="M196,147 l-43,-43" class="combo"/>
-<path d="M196,147 l43,43" class="combo"/>
-<rect rx="6" ry="6" x="182" y="134" width="28" height="26" class="combo"/>
-<text x="196" y="147" class="combo tap">ESCAPE</text>
+<g class="combo combopos-3">
+<path d="M159,133 l-57,-21" class="combo"/>
+<path d="M159,133 l78,58" class="combo"/>
+<rect rx="6" ry="6" x="145" y="120" width="28" height="26" class="combo"/>
+<text x="159" y="133" class="combo tap">ESCAPE</text>
 </g>
 </g>
 </g>
