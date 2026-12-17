@@ -126,13 +126,6 @@
     combos {
         compatible = "zmk,combos";
 
-        combo_c_h_backspace {
-            key-positions = <29 20>;
-            bindings = <&kp BACKSPACE>;
-            timeout-ms = <35>;
-            layers = <0>;
-        };
-
         combo_c_space_backspace {
             key-positions = <29 46>;
             bindings = <&kp BACKSPACE>;
@@ -154,8 +147,8 @@
             layers = <0>;
         };
 
-        combo_s_space_esc {
-            key-positions = <14 46>;
+        combo_a_s_space_esc {
+            key-positions = <13 14 46>;
             bindings = <&kp ESCAPE>;
             timeout-ms = <35>;
             layers = <0>;
