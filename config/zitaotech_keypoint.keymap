@@ -126,23 +126,37 @@
     combos {
         compatible = "zmk,combos";
 
-        combo_df_esc {
-            key-positions = <15 16>;
-            bindings = <&kp ESCAPE>;
-            timeout-ms = <35>;
-            layers = <0>;
-        };
-
-        combo_f_space_backspace {
-            key-positions = <16 46>;
+        combo_c_h_backspace {
+            key-positions = <29 20>;
             bindings = <&kp BACKSPACE>;
             timeout-ms = <35>;
             layers = <0>;
         };
 
-        combo_f_enter_lshift {
-            key-positions = <16 47>;
+        combo_c_space_backspace {
+            key-positions = <29 46>;
+            bindings = <&kp BACKSPACE>;
+            timeout-ms = <35>;
+            layers = <0>;
+        };
+
+        combo_comma_w_ctrl_backspace {
+            key-positions = <38 2>;
+            bindings = <&kp LC(BACKSPACE)>;
+            timeout-ms = <35>;
+            layers = <0>;
+        };
+
+        combo_z_space_lshift {
+            key-positions = <27 46>;
             bindings = <&kp LSHIFT>;
+            timeout-ms = <35>;
+            layers = <0>;
+        };
+
+        combo_s_space_esc {
+            key-positions = <14 46>;
+            bindings = <&kp ESCAPE>;
             timeout-ms = <35>;
             layers = <0>;
         };
@@ -158,7 +172,7 @@
 &mt LC(LS(LALT)) TAB  &kp Q             &kp W               &letter_mod LC(LEFT_SHIFT) E       &kp R        &kp T        &kp Y      &kp U      &letter_mod LC(LEFT_SHIFT) I           &kp O         &kp P  &mo DEVICE_LAYER_ID
 &mt LEFT_WIN GRAVE            &letter_mod LEFT_WIN A             &kp S               &kp D       &kp F        &kp G        &mkp LCLK  &mkp LCLK  &kp H           &kp J         &kp K  &kp L         &mt LEFT_WIN SEMI       &kp LC(LEFT_ALT)
 &kp LSHFT                     &letter_mod LSHIFT Z             &letter_mod LALT X               &letter_mod LCTRL C       &kp V        &kp B        &kp PG_DN  &kp PG_UP  &msc SCRL_DOWN  &msc SCRL_UP  &kp N  &kp M         &mt LCTRL COMMA         &mt LEFT_ALT DOT  &mt LEFT_SHIFT TAB  &kp LS(LALT)
-&kp LC(LEFT_SHIFT)            &mt LCTRL ESCAPE  &mt LALT BACKSPACE  &kp C_MUTE  &lt 1 SPACE  &lt 2 ENTER  &lt DEVICE_LAYER_ID ESCAPE      &mo 3      &lt 2 ENTER     &lt 1 SPACE   &kp C_MUTE  &lm 1 LSHIFT  &mt LC(LEFT_SHIFT) TAB  &none
+&kp LC(LEFT_SHIFT)            &mt LCTRL ESCAPE  &kp LALT            &kp C_MUTE  &lt 1 SPACE  &lt 2 ENTER  &lt DEVICE_LAYER_ID ESCAPE      &mo 3      &lt 2 ENTER     &lt 1 SPACE   &kp C_MUTE  &lm 1 LSHIFT  &mt LC(LEFT_SHIFT) TAB  &none
             >;
 
             // Sensor order: left encoder, right encoder.
@@ -176,11 +190,11 @@
             // No sensor-bindings: inherit rotations from the active lower layer.
         };
 
-        FN_NAV {
-            display-name = "FN_NAV";
+        FN {
+            display-name = "FN";
             bindings = <
 &kp CAPS  &kp F1   &kp F2    &kp F3          &kp F4          &kp F5       &kp F6  &msc SCRL_UP  &kp F8          &mkp MB1        &kp F10       &trans
-&kp F11   &kp END  &kp HOME  &msc SCRL_DOWN  &kp PAGE_DOWN   &kp F12      &trans  &trans        &kp BACKSPACE  &mmv MOVE_DOWN  &mmv MOVE_UP  &mmv MOVE_RIGHT  &trans    &trans
+&kp F11   &kp END  &kp HOME  &msc SCRL_DOWN  &kp PAGE_DOWN   &kp F12      &trans  &trans        &mmv MOVE_LEFT  &mmv MOVE_DOWN  &mmv MOVE_UP  &mmv MOVE_RIGHT  &trans    &trans
 &trans    &trans   &trans    &kp LC(INSERT)  &kp LS(INSERT)  &kp PAGE_UP  &trans  &trans        &trans          &trans          &trans        &trans           &trans    &trans  &trans  &trans
 &trans    &trans   &trans    &trans          &trans          &trans       &trans  &trans        &trans          &trans          &trans        &trans           &mkp MB2  &trans
             >;
