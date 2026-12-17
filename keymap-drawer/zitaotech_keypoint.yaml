@@ -45,13 +45,13 @@ layers:
   - Sft+LALT
   - Ctl+LEFT SHIFT
   - {t: ESCAPE, h: LCTRL}
-  - {t: BACKSPACE, h: LALT}
+  - LALT
   - MUTE
   - {t: SPACE, h: NUM_NAV}
-  - {t: ENTER, h: FN_NAV}
+  - {t: ENTER, h: FN}
   - {t: ESCAPE, h: DEVICE}
   - DEVICE
-  - {t: ENTER, h: FN_NAV}
+  - {t: ENTER, h: FN}
   - {t: SPACE, h: NUM_NAV}
   - MUTE
   - '&lm 1 LSHIFT'
@@ -114,7 +114,7 @@ layers:
   - {t: ▽, type: trans}
   - APPLICATION
   - {t: ▽, type: trans}
-  FN_NAV:
+  FN:
   - CAPS
   - F1
   - F2
@@ -135,7 +135,7 @@ layers:
   - F12
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - BACKSPACE
+  - '&mmv MOVE_LEFT'
   - '&mmv MOVE_DOWN'
   - '&mmv MOVE_UP'
   - '&mmv MOVE_RIGHT'
@@ -229,12 +229,18 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
 combos:
-- p: [15, 16]
-  k: ESCAPE
-  l: [BASE]
-- p: [16, 46]
+- p: [29, 20]
   k: BACKSPACE
   l: [BASE]
-- p: [16, 47]
+- p: [29, 46]
+  k: BACKSPACE
+  l: [BASE]
+- p: [38, 2]
+  k: Ctl+BACKSPACE
+  l: [BASE]
+- p: [27, 46]
   k: LSHIFT
+  l: [BASE]
+- p: [14, 46]
+  k: ESCAPE
   l: [BASE]
