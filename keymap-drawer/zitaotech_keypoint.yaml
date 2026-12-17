@@ -47,17 +47,17 @@ layers:
   - {t: ESCAPE, h: LCTRL}
   - LALT
   - MUTE
-  - {t: '&td_space_l', h: NUM_NAV}
+  - {t: '&td_space_l', h: NUM}
   - {t: ENTER, h: FN}
   - {t: ESCAPE, h: DEVICE}
   - DEVICE
   - {t: ENTER, h: FN}
-  - {t: '&td_space_r', h: NUM_NAV}
+  - {t: '&td_space_r', h: NUM}
   - MUTE
   - '&lm 1 LSHIFT'
   - {t: TAB, h: Ctl+LEFT SHIFT}
   - ''
-  NUM_NAV:
+  NUM:
   - {t: ▽, type: trans}
   - /
   - '9'
@@ -135,7 +135,7 @@ layers:
   - F12
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - '&mmv MOVE_LEFT'
+  - BACKSPACE
   - '&mmv MOVE_DOWN'
   - '&mmv MOVE_UP'
   - '&mmv MOVE_RIGHT'
