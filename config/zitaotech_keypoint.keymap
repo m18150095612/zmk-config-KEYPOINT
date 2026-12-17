@@ -48,10 +48,12 @@
     // Keep the original 200 ms layer hold independent of double-tap detection.
     // A quick second press goes straight to tap-dance, so it can be held to repeat.
     behaviors {
+        // BASE combos can delay the second left Space press by 35 ms.
+        // Allow 230 + 35 ms here while keeping the physical quick tap at 230 ms.
         td_space_l: tap_dance_space_left {
             compatible = "zmk,behavior-tap-dance";
             #binding-cells = <0>;
-            tapping-term-ms = <230>;
+            tapping-term-ms = <265>;
             bindings = <&kp SPACE>, <&kp ESCAPE>;
         };
 
