@@ -142,7 +142,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - '&td_fn_z'
   - {t: ▽, type: trans}
   - Ctl+INSERT
   - Sft+INSERT
@@ -229,9 +229,6 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
 combos:
-- p: [29, 46]
-  k: BACKSPACE
-  l: [BASE]
-- p: [13, 14, 46]
+- p: [15, 16]
   k: ESCAPE
   l: [BASE]
