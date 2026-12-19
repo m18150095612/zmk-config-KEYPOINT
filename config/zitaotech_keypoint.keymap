@@ -16,6 +16,17 @@
 #define DEVICE_LAYER_ID 3
 #define BOT bootloader
 
+// Mod-taps and layer-taps share the same hold threshold on every layer.
+&mt {
+    flavor = "tap-preferred";
+    tapping-term-ms = <300>;
+};
+
+&lt {
+    flavor = "tap-preferred";
+    tapping-term-ms = <300>;
+};
+
 / {
     behaviors {
         td0: tap_dance_0 {
@@ -45,42 +56,6 @@
         };
     };
 
-    // Keep the original 200 ms layer hold independent of double-tap detection.
-    // A quick second press goes straight to tap-dance, so it can be held to repeat.
-    behaviors {
-        td_space_l: tap_dance_space_left {
-            compatible = "zmk,behavior-tap-dance";
-            #binding-cells = <0>;
-            tapping-term-ms = <230>;
-            bindings = <&kp SPACE>, <&kp BACKSPACE>;
-        };
-
-        td_space_r: tap_dance_space_right {
-            compatible = "zmk,behavior-tap-dance";
-            #binding-cells = <0>;
-            tapping-term-ms = <230>;
-            bindings = <&kp SPACE>, <&kp BACKSPACE>;
-        };
-
-        sp_l: space_left {
-            compatible = "zmk,behavior-hold-tap";
-            #binding-cells = <2>;
-            flavor = "tap-preferred";
-            tapping-term-ms = <200>;
-            quick-tap-ms = <230>;
-            bindings = <&mo>, <&td_space_l>;
-        };
-
-        sp_r: space_right {
-            compatible = "zmk,behavior-hold-tap";
-            #binding-cells = <2>;
-            flavor = "tap-preferred";
-            tapping-term-ms = <200>;
-            quick-tap-ms = <230>;
-            bindings = <&mo>, <&td_space_r>;
-        };
-    };
-
     behaviors {
         td_fn_z: tap_dance_fn_shift_caps {
             compatible = "zmk,behavior-tap-dance";
@@ -94,7 +69,8 @@
         hm: homerow_mods {
             compatible = "zmk,behavior-hold-tap";
             #binding-cells = <2>;
-            tapping-term-ms = <500>;
+            flavor = "tap-preferred";
+            tapping-term-ms = <300>;
             bindings = <&kp &kp>;
         };
     };
@@ -115,7 +91,7 @@
             compatible = "zmk,behavior-hold-tap";
             #binding-cells = <2>;
             flavor = "tap-preferred";     /* 单击优先 */
-            tapping-term-ms = <200>;       /* 长按阈值 */
+            tapping-term-ms = <300>;       /* 长按阈值 */
             bindings = <&none &mkp>;        /* hold=none, tap=Lmouse */
         };
     };
@@ -125,7 +101,7 @@
             compatible = "zmk,behavior-hold-tap";
             #binding-cells = <2>;
             flavor = "tap-preferred";     /* 单击优先 */
-            tapping-term-ms = <200>;       /* 长按阈值 */
+            tapping-term-ms = <300>;       /* 长按阈值 */
             bindings = <&mkp &kp>;        /* hold=mou key press, tap=key*/
         };
     };
@@ -189,7 +165,7 @@
 &mt LC(LS(LALT)) TAB  &kp Q             &kp W               &letter_mod LC(LEFT_SHIFT) E       &kp R        &kp T        &kp Y      &kp U      &letter_mod LC(LEFT_SHIFT) I           &kp O         &kp P  &mo DEVICE_LAYER_ID
 &mt LEFT_WIN GRAVE            &letter_mod LEFT_WIN A             &kp S               &kp D       &kp F        &kp G        &mkp LCLK  &mkp LCLK  &kp H           &kp J         &kp K  &kp L         &mt LEFT_WIN SEMI       &kp LC(LEFT_ALT)
 &kp LSHFT                     &letter_mod LSHIFT Z             &letter_mod LALT X               &letter_mod LCTRL C       &kp V        &kp B        &kp PG_DN  &kp PG_UP  &msc SCRL_DOWN  &msc SCRL_UP  &kp N  &kp M         &mt LCTRL COMMA         &mt LEFT_ALT DOT  &mt LEFT_SHIFT TAB  &kp LS(LALT)
-&kp LC(LEFT_SHIFT)            &mt LCTRL ESCAPE  &kp LALT            &kp C_MUTE  &sp_l 1 0    &lt 2 ENTER  &lt DEVICE_LAYER_ID ESCAPE      &mo 3      &lt 2 ENTER     &sp_r 1 0     &kp C_MUTE  &lm 1 LSHIFT  &mt LC(LEFT_SHIFT) TAB  &none
+&kp LC(LEFT_SHIFT)            &mt LCTRL ESCAPE  &kp LALT            &kp C_MUTE  &lt 1 SPACE  &lt 2 ENTER  &lt DEVICE_LAYER_ID BACKSPACE  &lt DEVICE_LAYER_ID ESCAPE  &lt 2 ENTER  &lt 1 SPACE     &kp C_MUTE  &lm 1 LSHIFT  &mt LC(LEFT_SHIFT) TAB  &none
             >;
 
             // Sensor order: left encoder, right encoder.
