@@ -47,12 +47,12 @@ layers:
   - {t: ESCAPE, h: LCTRL}
   - LALT
   - MUTE
-  - {t: '&td_space_l', h: NUM}
+  - {t: SPACE, h: NUM}
   - {t: ENTER, h: FN}
+  - {t: BACKSPACE, h: DEVICE}
   - {t: ESCAPE, h: DEVICE}
-  - DEVICE
   - {t: ENTER, h: FN}
-  - {t: '&td_space_r', h: NUM}
+  - {t: SPACE, h: NUM}
   - MUTE
   - '&lm 1 LSHIFT'
   - {t: TAB, h: Ctl+LEFT SHIFT}
