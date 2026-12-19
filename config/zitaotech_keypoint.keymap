@@ -19,12 +19,12 @@
 // Mod-taps and layer-taps share the same hold threshold on every layer.
 &mt {
     flavor = "tap-preferred";
-    tapping-term-ms = <300>;
+    tapping-term-ms = <200>;
 };
 
 &lt {
     flavor = "tap-preferred";
-    tapping-term-ms = <300>;
+    tapping-term-ms = <200>;
 };
 
 / {
@@ -70,18 +70,18 @@
             compatible = "zmk,behavior-hold-tap";
             #binding-cells = <2>;
             flavor = "tap-preferred";
-            tapping-term-ms = <300>;
+            tapping-term-ms = <200>;
             bindings = <&kp &kp>;
         };
     };
 
-    // A, E, I, Z, X and C use a 300 ms tap-preferred hold threshold.
+    // A, E, I, Z, X and C use a 200 ms tap-preferred hold threshold.
     behaviors {
         letter_mod: letter_mod {
             compatible = "zmk,behavior-hold-tap";
             #binding-cells = <2>;
             flavor = "tap-preferred";
-            tapping-term-ms = <300>;
+            tapping-term-ms = <200>;
             bindings = <&kp &kp>;
         };
     };
@@ -91,7 +91,7 @@
             compatible = "zmk,behavior-hold-tap";
             #binding-cells = <2>;
             flavor = "tap-preferred";     /* 单击优先 */
-            tapping-term-ms = <300>;       /* 长按阈值 */
+            tapping-term-ms = <200>;       /* 长按阈值 */
             bindings = <&none &mkp>;        /* hold=none, tap=Lmouse */
         };
     };
@@ -101,7 +101,7 @@
             compatible = "zmk,behavior-hold-tap";
             #binding-cells = <2>;
             flavor = "tap-preferred";     /* 单击优先 */
-            tapping-term-ms = <300>;       /* 长按阈值 */
+            tapping-term-ms = <200>;       /* 长按阈值 */
             bindings = <&mkp &kp>;        /* hold=mou key press, tap=key*/
         };
     };
