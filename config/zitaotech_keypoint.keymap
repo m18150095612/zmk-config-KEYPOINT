@@ -162,10 +162,10 @@
         BASE {
             display-name = "BASE";
             bindings = <
-&mt LC(LS(LALT)) TAB  &kp Q             &kp W               &letter_mod LC(LEFT_SHIFT) E       &kp R        &kp T        &kp Y      &kp U      &letter_mod LC(LEFT_SHIFT) I           &kp O         &kp P  &mo DEVICE_LAYER_ID
-&mt LEFT_WIN GRAVE            &letter_mod LEFT_WIN A             &kp S               &kp D       &kp F        &kp G        &mkp LCLK  &mkp LCLK  &kp H           &kp J         &kp K  &kp L         &mt LEFT_WIN SEMI       &kp LC(LEFT_ALT)
+&mo DEVICE_LAYER_ID  &kp Q             &kp W               &letter_mod LC(LEFT_SHIFT) E       &kp R        &kp T        &kp Y      &kp U      &letter_mod LC(LEFT_SHIFT) I           &kp O         &kp P  &mo DEVICE_LAYER_ID
+&kp GRAVE            &letter_mod LEFT_WIN A             &kp S               &kp D       &kp F        &kp G        &mkp LCLK  &mkp LCLK  &kp H           &kp J         &kp K  &kp L         &mt LEFT_WIN SEMI       &kp LC(LEFT_ALT)
 &kp LSHFT                     &letter_mod LSHIFT Z             &letter_mod LALT X               &letter_mod LCTRL C       &kp V        &kp B        &kp PG_DN  &kp PG_UP  &msc SCRL_DOWN  &msc SCRL_UP  &kp N  &kp M         &mt LCTRL COMMA         &mt LEFT_ALT DOT  &mt LEFT_SHIFT TAB  &kp LS(LALT)
-&kp LC(LEFT_SHIFT)            &mt LCTRL ESCAPE  &kp LALT            &kp C_MUTE  &lt 1 SPACE  &lt 2 ENTER  &lt DEVICE_LAYER_ID BACKSPACE  &lt DEVICE_LAYER_ID ESCAPE  &lt 2 ENTER  &lt 1 SPACE     &kp C_MUTE  &lm 1 LSHIFT  &mt LC(LEFT_SHIFT) TAB  &none
+&kp LC(LEFT_SHIFT)            &none  &none            &kp C_MUTE  &kp BACKSPACE  &lt 1 SPACE  &lt 2 ENTER  &lt 2 ENTER  &lt 1 SPACE  &lm 1 LSHIFT     &kp C_MUTE  &none  &none  &none
             >;
 
             // Sensor order: left encoder, right encoder.
@@ -178,7 +178,7 @@
 &trans     &kp SLASH         &kp NUMBER_9  &kp NUMBER_8  &kp NUMBER_7  &kp MINUS     &trans     &trans     &trans    &trans    &trans        &trans
 &kp BSLH   &kp SINGLE_QUOTE  &kp N6        &kp NUMBER_5  &kp N4        &kp EQUAL     &mkp RCLK  &mkp RCLK  &kp LEFT  &kp DOWN  &kp UP_ARROW  &kp RIGHT  &mt LEFT_WIN GRAVE  &trans
 &kp COMMA  &kp KP_DOT        &kp N3        &kp N2        &kp N1        &kp NUMBER_0  &trans     &trans     &trans    &trans    &trans        &trans     &kp LBKT           &kp RBKT  &mt LEFT_SHIFT K_APPLICATION  &trans
-&trans     &trans            &trans        &trans        &trans        &trans        &trans     &trans     &trans    &trans    &trans        &trans     &kp K_APPLICATION  &trans
+&trans     &none            &none        &trans        &trans        &trans        &trans     &trans     &trans    &trans    &trans        &none     &none  &trans
             >;
             // No sensor-bindings: inherit rotations from the active lower layer.
         };
@@ -189,7 +189,7 @@
 &kp CAPS  &kp F1   &kp F2    &kp F3          &kp F4          &kp F5       &kp F6  &msc SCRL_UP  &kp F8          &mkp MB1        &kp F10       &trans
 &kp F11   &kp END  &kp HOME  &msc SCRL_DOWN  &kp PAGE_DOWN   &kp F12      &trans  &trans        &kp BACKSPACE   &mmv MOVE_DOWN  &mmv MOVE_UP  &mmv MOVE_RIGHT  &trans    &trans
 &trans    &td_fn_z &trans    &kp LC(INSERT)  &kp LS(INSERT)  &kp PAGE_UP  &trans  &trans        &trans          &trans          &trans        &trans           &trans    &trans  &trans  &trans
-&trans    &trans   &trans    &trans          &trans          &trans       &trans  &trans        &trans          &trans          &trans        &trans           &mkp MB2  &trans
+&trans    &none   &none    &trans          &trans          &trans       &trans  &trans        &trans          &trans          &trans        &none           &none  &trans
             >;
         };
 
@@ -199,7 +199,7 @@
 &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
 &trans  &trans  &trans  &trans  &BOT  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
 &trans  &trans  &trans  &trans  &trans  &trans  &trans  &out OUT_TOG  &td_bt_clear  &bt BT_DISC 1  &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &none  &none  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &none  &none  &trans
             >;
 
             sensor-bindings = <&BLE_encoder &BLE_encoder_right>;
