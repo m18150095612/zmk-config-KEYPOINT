@@ -1,7 +1,7 @@
 layout: {zmk_keyboard: zitaotech_keypoint}
 layers:
   BASE:
-  - {t: TAB, h: Ctl+Sft+LALT}
+  - DEVICE
   - Q
   - W
   - {t: E, h: Ctl+LEFT SHIFT}
@@ -13,7 +13,7 @@ layers:
   - O
   - P
   - DEVICE
-  - {t: '`', h: LEFT WIN}
+  - '`'
   - {t: A, h: LEFT WIN}
   - S
   - D
@@ -44,18 +44,18 @@ layers:
   - {t: TAB, h: LEFT SHIFT}
   - Sft+LALT
   - Ctl+LEFT SHIFT
-  - {t: ESCAPE, h: LCTRL}
-  - LALT
+  - ''
+  - ''
   - MUTE
+  - BACKSPACE
   - {t: SPACE, h: NUM}
   - {t: ENTER, h: FN}
-  - {t: BACKSPACE, h: DEVICE}
-  - {t: ESCAPE, h: DEVICE}
   - {t: ENTER, h: FN}
   - {t: SPACE, h: NUM}
-  - MUTE
   - '&lm 1 LSHIFT'
-  - {t: TAB, h: Ctl+LEFT SHIFT}
+  - MUTE
+  - ''
+  - ''
   - ''
   NUM:
   - {t: ▽, type: trans}
@@ -101,7 +101,8 @@ layers:
   - {t: APPLICATION, h: LEFT SHIFT}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - ''
+  - ''
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {type: held}
@@ -110,9 +111,8 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - APPLICATION
+  - ''
+  - ''
   - {t: ▽, type: trans}
   FN:
   - CAPS
@@ -158,7 +158,8 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - ''
+  - ''
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -167,23 +168,22 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - '&mkp MB2'
+  - ''
+  - ''
   - {t: ▽, type: trans}
   DEVICE:
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
   - {type: held}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -215,6 +215,8 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
+  - ''
+  - ''
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -223,10 +225,8 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - ''
+  - ''
   - {t: ▽, type: trans}
 combos:
 - p: [15, 16]
