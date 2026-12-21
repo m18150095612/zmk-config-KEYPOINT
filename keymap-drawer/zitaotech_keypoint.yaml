@@ -44,8 +44,8 @@ layers:
   - {t: TAB, h: LEFT SHIFT}
   - Sft+LALT
   - Ctl+LEFT SHIFT
-  - ''
   - BACKSPACE
+  - ''
   - MUTE
   - {t: SPACE, h: NUM}
   - {t: ENTER, h: FN}
@@ -54,8 +54,8 @@ layers:
   - {t: ENTER, h: FN}
   - {t: SPACE, h: NUM}
   - MUTE
+  - ''
   - '&lm 1 LSHIFT'
-  - ''
   - ''
   NUM:
   - {t: ▽, type: trans}
