@@ -45,16 +45,16 @@ layers:
   - Sft+LALT
   - Ctl+LEFT SHIFT
   - ''
-  - ''
-  - MUTE
   - BACKSPACE
-  - {t: SPACE, h: NUM}
-  - {t: ENTER, h: FN}
-  - {t: ENTER, h: FN}
-  - {t: SPACE, h: NUM}
-  - '&lm 1 LSHIFT'
   - MUTE
+  - {t: SPACE, h: NUM}
+  - {t: ENTER, h: FN}
   - ''
+  - ''
+  - {t: ENTER, h: FN}
+  - {t: SPACE, h: NUM}
+  - MUTE
+  - '&lm 1 LSHIFT'
   - ''
   - ''
   NUM:
@@ -104,8 +104,8 @@ layers:
   - ''
   - ''
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
   - {type: held}
+  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -162,8 +162,8 @@ layers:
   - ''
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
   - {type: held}
+  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
