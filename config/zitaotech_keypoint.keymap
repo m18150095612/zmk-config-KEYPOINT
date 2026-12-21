@@ -165,7 +165,7 @@
 &mo DEVICE_LAYER_ID  &kp Q             &kp W               &letter_mod LC(LEFT_SHIFT) E       &kp R        &kp T        &kp Y      &kp U      &letter_mod LC(LEFT_SHIFT) I           &kp O         &kp P  &mo DEVICE_LAYER_ID
 &kp GRAVE            &letter_mod LEFT_WIN A             &kp S               &kp D       &kp F        &kp G        &mkp LCLK  &mkp LCLK  &kp H           &kp J         &kp K  &kp L         &mt LEFT_WIN SEMI       &kp LC(LEFT_ALT)
 &kp LSHFT                     &letter_mod LSHIFT Z             &letter_mod LALT X               &letter_mod LCTRL C       &kp V        &kp B        &kp PG_DN  &kp PG_UP  &msc SCRL_DOWN  &msc SCRL_UP  &kp N  &kp M         &mt LCTRL COMMA         &mt LEFT_ALT DOT  &mt LEFT_SHIFT TAB  &kp LS(LALT)
-&kp LC(LEFT_SHIFT)            &none  &none            &kp C_MUTE  &kp BACKSPACE  &lt 1 SPACE  &lt 2 ENTER  &lt 2 ENTER  &lt 1 SPACE  &lm 1 LSHIFT     &kp C_MUTE  &none  &none  &none
+&kp LC(LEFT_SHIFT)  &none  &kp BACKSPACE  &kp C_MUTE  &lt 1 SPACE  &lt 2 ENTER  &none  &none  &lt 2 ENTER  &lt 1 SPACE  &kp C_MUTE  &lm 1 LSHIFT  &none  &none
             >;
 
             // Sensor order: left encoder, right encoder.
