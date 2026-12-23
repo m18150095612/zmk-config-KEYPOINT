@@ -3,19 +3,19 @@ layers:
   BASE:
   - DEVICE
   - Q
-  - W
+  - {t: W, h: Sft+LALT}
   - {t: E, h: Ctl+LEFT SHIFT}
   - R
   - T
   - Y
   - U
   - {t: I, h: Ctl+LEFT SHIFT}
-  - O
+  - {t: O, h: Sft+LALT}
   - P
   - DEVICE
   - '`'
   - {t: A, h: LEFT WIN}
-  - S
+  - {t: S, h: Ctl+LEFT ALT}
   - D
   - F
   - G
@@ -24,7 +24,7 @@ layers:
   - H
   - J
   - K
-  - L
+  - {t: L, h: Ctl+LEFT ALT}
   - {t: ;, h: LEFT WIN}
   - Ctl+LEFT ALT
   - LSHFT
@@ -55,7 +55,7 @@ layers:
   - {t: SPACE, h: NUM}
   - MUTE
   - ''
-  - '&lm 1 LSHIFT'
+  - {t: ESCAPE, h: '&shift_num'}
   - ''
   NUM:
   - {t: ▽, type: trans}
