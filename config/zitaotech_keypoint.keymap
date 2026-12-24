@@ -181,11 +181,12 @@
         compatible = "zmk,keymap";
 
         // Rotary push buttons: position 45 = left; position 52 = right (zero-based).
+        // Keep H J K L U D M N as plain BASE keys for continuous Mouse Master input.
         BASE {
             display-name = "BASE";
             bindings = <
 &mo DEVICE_LAYER_ID  &kp Q             &letter_mod LS(LALT) W               &letter_mod LC(LEFT_SHIFT) E       &kp R        &kp T        &kp Y      &kp U      &letter_mod LC(LEFT_SHIFT) I           &letter_mod LS(LALT) O         &kp P  &mo DEVICE_LAYER_ID
-&kp GRAVE            &letter_mod LEFT_WIN A             &letter_mod LC(LEFT_ALT) S               &kp D       &kp F        &kp G        &mkp LCLK  &mkp LCLK  &kp H           &kp J         &kp K  &letter_mod LC(LEFT_ALT) L         &mt LEFT_WIN SEMI       &kp LC(LEFT_ALT)
+&kp GRAVE            &letter_mod LEFT_WIN A             &letter_mod LC(LEFT_ALT) S               &kp D       &kp F        &kp G        &mkp LCLK  &mkp LCLK  &kp H           &kp J         &kp K  &kp L         &mt LEFT_WIN SEMI       &kp LC(LEFT_ALT)
 &kp LSHFT                     &letter_mod LSHIFT Z             &letter_mod LALT X               &letter_mod LCTRL C       &kp V        &kp B        &kp PG_DN  &kp PG_UP  &msc SCRL_DOWN  &msc SCRL_UP  &kp N  &kp M         &mt LCTRL COMMA         &mt LEFT_ALT DOT  &mt LEFT_SHIFT TAB  &kp LS(LALT)
 &kp LC(LEFT_SHIFT)  &kp BACKSPACE  &none  &kp C_MUTE  &lt 1 SPACE  &lt 2 ENTER  &none  &none  &lt 2 ENTER  &lt 1 SPACE  &kp C_MUTE  &none  &num_esc 0 ESCAPE  &none
             >;
