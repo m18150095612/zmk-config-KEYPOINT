@@ -56,6 +56,27 @@
         };
     };
 
+    // NUM Q: tap for slash, double-tap for backslash.
+    behaviors {
+        td_num_q: tap_dance_num_slashes {
+            compatible = "zmk,behavior-tap-dance";
+            #binding-cells = <0>;
+            tapping-term-ms = <230>;
+            bindings = <&kp SLASH>, <&kp BSLH>;
+        };
+    };
+
+    // FN position 40: hold for left Shift, tap for a right click.
+    behaviors {
+        fn_shift_click: fn_shift_click {
+            compatible = "zmk,behavior-hold-tap";
+            #binding-cells = <2>;
+            flavor = "tap-preferred";
+            tapping-term-ms = <200>;
+            bindings = <&kp>, <&mkp>;
+        };
+    };
+
     behaviors {
         td_fn_z: tap_dance_fn_shift_caps {
             compatible = "zmk,behavior-tap-dance";
@@ -123,10 +144,10 @@
         };
     };
 
-    // Below right Tab: hold for Shift + NUM, tap for Escape.
+    // Below right Escape: hold for Shift + NUM, tap for Tab.
     // A fixed macro fits the hold-tap's single hold parameter.
     behaviors {
-        num_esc: num_esc {
+        num_tab: num_tab {
             compatible = "zmk,behavior-hold-tap";
             #binding-cells = <2>;
             flavor = "hold-preferred";
@@ -186,9 +207,9 @@
             display-name = "BASE";
             bindings = <
 &mo DEVICE_LAYER_ID  &kp Q             &letter_mod LS(LALT) W               &letter_mod LC(LEFT_SHIFT) E       &kp R        &kp T        &kp Y      &kp U      &letter_mod LC(LEFT_SHIFT) I           &letter_mod LS(LALT) O         &kp P  &mo DEVICE_LAYER_ID
-&kp GRAVE            &letter_mod LEFT_WIN A             &letter_mod LC(LEFT_ALT) S               &kp D       &kp F        &kp G        &mkp LCLK  &mkp LCLK  &kp H           &kp J         &kp K  &kp L         &mt LEFT_WIN SEMI       &kp LC(LEFT_ALT)
-&kp LSHFT                     &letter_mod LSHIFT Z             &letter_mod LALT X               &letter_mod LCTRL C       &kp V        &kp B        &kp PG_DN  &kp PG_UP  &msc SCRL_DOWN  &msc SCRL_UP  &kp N  &kp M         &mt LCTRL COMMA         &mt LEFT_ALT DOT  &mt LEFT_SHIFT TAB  &kp LS(LALT)
-&kp LC(LEFT_SHIFT)  &kp BACKSPACE  &none  &kp C_MUTE  &lt 1 SPACE  &lt 2 ENTER  &none  &none  &lt 2 ENTER  &lt 1 SPACE  &kp C_MUTE  &none  &num_esc 0 ESCAPE  &none
+&none                &letter_mod LEFT_WIN A             &letter_mod LC(LEFT_ALT) S               &kp D       &kp F        &kp G        &mkp LCLK  &mkp LCLK  &kp H           &kp J         &kp K  &kp L         &mt LEFT_WIN SEMI       &none
+&none                         &letter_mod LSHIFT Z             &letter_mod LALT X               &letter_mod LCTRL C       &kp V        &kp B        &kp PG_DN  &kp PG_UP  &msc SCRL_DOWN  &msc SCRL_UP  &kp N  &kp M         &mt LCTRL COMMA         &mt LEFT_ALT DOT  &mt LEFT_SHIFT ESCAPE  &none
+&none               &kp BACKSPACE  &none  &kp C_MUTE  &lt 1 SPACE  &lt 2 ENTER  &none  &none  &lt 2 ENTER  &lt 1 SPACE  &kp C_MUTE  &none  &num_tab 0 TAB     &none
             >;
 
             // Sensor order: left encoder, right encoder.
@@ -198,10 +219,10 @@
         NUM {
             display-name = "NUM";
             bindings = <
-&trans     &kp SLASH         &kp NUMBER_9  &kp NUMBER_8  &kp NUMBER_7  &kp MINUS     &trans     &trans     &trans    &trans    &trans        &trans
-&kp BSLH   &kp SINGLE_QUOTE  &kp N6        &kp NUMBER_5  &kp N4        &kp EQUAL     &mkp RCLK  &mkp RCLK  &kp LEFT  &kp DOWN  &kp UP_ARROW  &kp RIGHT  &mt LEFT_WIN GRAVE  &trans
-&kp COMMA  &kp KP_DOT        &kp N3        &kp N2        &kp N1        &kp NUMBER_0  &trans     &trans     &trans    &trans    &trans        &trans     &kp LBKT           &kp RBKT  &mt LEFT_SHIFT K_APPLICATION  &trans
-&trans     &none            &none        &trans        &trans        &trans        &trans     &trans     &trans    &trans    &trans        &none     &none  &trans
+&none      &td_num_q         &kp NUMBER_9  &kp NUMBER_8  &kp NUMBER_7  &kp MINUS     &trans     &trans     &trans    &trans    &trans        &none
+&none      &kp SINGLE_QUOTE  &kp N6        &kp NUMBER_5  &kp N4        &kp EQUAL     &mkp RCLK  &mkp RCLK  &kp LEFT  &kp DOWN  &kp UP_ARROW  &kp RIGHT  &mt LEFT_WIN GRAVE  &none
+&none      &kp KP_DOT        &kp N3        &kp N2        &kp N1        &kp NUMBER_0  &trans     &trans     &trans    &trans    &trans        &trans     &kp LBKT           &kp RBKT  &mt LEFT_SHIFT K_APPLICATION  &none
+&none      &none            &none        &trans        &trans        &trans        &trans     &trans     &trans    &trans    &trans        &none     &none  &none
             >;
             // No sensor-bindings: inherit rotations from the active lower layer.
         };
@@ -209,20 +230,20 @@
         FN {
             display-name = "FN";
             bindings = <
-&kp CAPS  &kp F1   &kp F2    &kp F3          &kp F4          &kp F5       &kp F6  &msc SCRL_UP  &kp F8          &mkp MB1        &kp F10       &trans
-&kp F11   &kp END  &kp HOME  &msc SCRL_DOWN  &kp PAGE_DOWN   &kp F12      &trans  &trans        &kp BACKSPACE   &mmv MOVE_DOWN  &mmv MOVE_UP  &mmv MOVE_RIGHT  &trans    &trans
-&trans    &td_fn_z &trans    &kp LC(INSERT)  &kp LS(INSERT)  &kp PAGE_UP  &trans  &trans        &trans          &trans          &trans        &trans           &trans    &trans  &trans  &trans
-&trans    &none   &none    &trans          &trans          &trans       &trans  &trans        &trans          &trans          &trans        &none           &none  &trans
+&none     &kp F1   &kp F2    &kp F3          &kp F4          &kp F5       &kp F6  &msc SCRL_UP  &kp F8          &mkp MB1        &kp F10       &none
+&none     &kp END  &kp HOME  &msc SCRL_DOWN  &kp PAGE_DOWN   &kp F12      &trans  &trans        &kp BACKSPACE   &mmv MOVE_DOWN  &mmv MOVE_UP  &mmv MOVE_RIGHT  &kp F11   &none
+&none     &td_fn_z &trans    &kp LC(INSERT)  &kp LS(INSERT)  &kp PAGE_UP  &trans  &trans        &trans          &trans          &trans        &trans           &trans    &trans  &fn_shift_click LEFT_SHIFT RCLK  &none
+&none     &none   &none    &trans          &trans          &trans       &trans  &trans        &trans          &trans          &trans        &none           &none  &none
             >;
         };
 
         DEVICE {
             display-name = "DEVICE";
             bindings = <
-&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &BOT  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans  &trans  &out OUT_TOG  &td_bt_clear  &bt BT_DISC 1  &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &none  &none  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &none  &none  &trans
+&none   &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &none
+&none   &trans  &trans  &trans  &BOT  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &none
+&none   &trans  &trans  &trans  &trans  &trans  &trans  &out OUT_TOG  &td_bt_clear  &bt BT_DISC 1  &trans  &trans  &trans  &trans  &trans  &none
+&none   &none  &none  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &none  &none  &none
             >;
 
             sensor-bindings = <&BLE_encoder &BLE_encoder_right>;
