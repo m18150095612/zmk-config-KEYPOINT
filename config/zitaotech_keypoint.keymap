@@ -208,10 +208,10 @@
         NUM {
             display-name = "NUM";
             bindings = <
-&none      &td_num_q         &kp NUMBER_9  &kp NUMBER_8  &kp NUMBER_7  &kp MINUS     &trans     &trans     &trans    &trans    &trans        &none
+&trans      &td_num_q         &kp NUMBER_9  &kp NUMBER_8  &kp NUMBER_7  &kp MINUS     &trans     &trans     &trans    &trans    &trans        &trans
 &none      &kp SINGLE_QUOTE  &kp N6        &kp NUMBER_5  &kp N4        &kp EQUAL     &mkp RCLK  &mkp RCLK  &kp LEFT  &kp DOWN  &kp UP_ARROW  &kp RIGHT  &mt LEFT_WIN GRAVE  &none
 &none      &kp KP_DOT        &kp N3        &kp N2        &kp N1        &kp NUMBER_0  &trans     &trans     &trans    &trans    &trans        &trans     &kp LBKT           &kp RBKT  &mt LEFT_SHIFT K_APPLICATION  &none
-&none      &none            &none        &trans        &trans        &trans        &trans     &trans     &trans    &trans    &trans        &none     &none  &none
+&none      &trans            &none        &trans        &trans        &trans        &trans     &trans     &trans    &trans    &trans        &none     &trans  &none
             >;
             // No sensor-bindings: inherit rotations from the active lower layer.
         };
@@ -219,20 +219,20 @@
         FN {
             display-name = "FN";
             bindings = <
-&none     &kp F1   &kp F2    &kp F3          &kp F4          &kp F5       &kp F6  &msc SCRL_UP  &kp F8          &mkp MB1        &kp F10       &none
+&trans     &kp F1   &kp F2    &kp F3          &kp F4          &kp F5       &kp F6  &msc SCRL_UP  &kp F8          &mkp MB1        &kp F10       &trans
 &none     &kp END  &kp HOME  &msc SCRL_DOWN  &kp PAGE_DOWN   &kp F12      &trans  &trans        &mmv MOVE_LEFT   &mmv MOVE_DOWN  &mmv MOVE_UP  &mmv MOVE_RIGHT  &kp F11   &none
 &none     &td_fn_z &trans    &kp LC(INSERT)  &kp LS(INSERT)  &kp PAGE_UP  &trans  &trans        &trans          &trans          &trans        &trans           &trans    &trans  &trans  &none
-&none     &none   &none    &trans          &trans          &trans       &trans  &trans        &trans          &trans          &trans        &none           &mkp RCLK  &none
+&none     &trans   &none    &trans          &trans          &trans       &trans  &trans        &trans          &trans          &trans        &none           &mkp RCLK  &none
             >;
         };
 
         DEVICE {
             display-name = "DEVICE";
             bindings = <
-&none   &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &none
+&trans   &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
 &none   &trans  &trans  &trans  &BOT  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &none
 &none   &trans  &trans  &trans  &trans  &trans  &trans  &out OUT_TOG  &td_bt_clear  &bt BT_DISC 1  &trans  &trans  &trans  &trans  &trans  &none
-&none   &none  &none  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &none  &none  &none
+&none   &trans  &none  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &none  &trans  &none
             >;
 
             sensor-bindings = <&BLE_encoder &BLE_encoder_right>;
