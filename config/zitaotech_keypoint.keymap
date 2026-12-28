@@ -66,17 +66,6 @@
         };
     };
 
-    // FN position 40: hold for left Shift, tap for a right click.
-    behaviors {
-        fn_shift_click: fn_shift_click {
-            compatible = "zmk,behavior-hold-tap";
-            #binding-cells = <2>;
-            flavor = "tap-preferred";
-            tapping-term-ms = <200>;
-            bindings = <&kp>, <&mkp>;
-        };
-    };
-
     behaviors {
         td_fn_z: tap_dance_fn_shift_caps {
             compatible = "zmk,behavior-tap-dance";
@@ -232,8 +221,8 @@
             bindings = <
 &none     &kp F1   &kp F2    &kp F3          &kp F4          &kp F5       &kp F6  &msc SCRL_UP  &kp F8          &mkp MB1        &kp F10       &none
 &none     &kp END  &kp HOME  &msc SCRL_DOWN  &kp PAGE_DOWN   &kp F12      &trans  &trans        &mmv MOVE_LEFT   &mmv MOVE_DOWN  &mmv MOVE_UP  &mmv MOVE_RIGHT  &kp F11   &none
-&none     &td_fn_z &trans    &kp LC(INSERT)  &kp LS(INSERT)  &kp PAGE_UP  &trans  &trans        &trans          &trans          &trans        &trans           &trans    &trans  &fn_shift_click LEFT_SHIFT RCLK  &none
-&none     &none   &none    &trans          &trans          &trans       &trans  &trans        &trans          &trans          &trans        &none           &none  &none
+&none     &td_fn_z &trans    &kp LC(INSERT)  &kp LS(INSERT)  &kp PAGE_UP  &trans  &trans        &trans          &trans          &trans        &trans           &trans    &trans  &trans  &none
+&none     &none   &none    &trans          &trans          &trans       &trans  &trans        &trans          &trans          &trans        &none           &mkp RCLK  &none
             >;
         };
 
