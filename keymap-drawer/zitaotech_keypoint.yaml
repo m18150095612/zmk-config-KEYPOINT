@@ -58,7 +58,7 @@ layers:
   - {t: TAB, h: '&shift_num'}
   - ''
   NUM:
-  - ''
+  - {t: ▽, type: trans}
   - '&td_num_q'
   - '9'
   - '8'
@@ -69,7 +69,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - ''
+  - {t: ▽, type: trans}
   - ''
   - ''''
   - '6'
@@ -101,7 +101,7 @@ layers:
   - {t: APPLICATION, h: LEFT SHIFT}
   - ''
   - ''
-  - ''
+  - {t: ▽, type: trans}
   - ''
   - {t: ▽, type: trans}
   - {type: held}
@@ -112,10 +112,10 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - ''
-  - ''
+  - {t: ▽, type: trans}
   - ''
   FN:
-  - ''
+  - {t: ▽, type: trans}
   - F1
   - F2
   - F3
@@ -126,7 +126,7 @@ layers:
   - F8
   - '&mkp MB1'
   - F10
-  - ''
+  - {t: ▽, type: trans}
   - ''
   - END
   - HOME
@@ -158,7 +158,7 @@ layers:
   - {t: ▽, type: trans}
   - ''
   - ''
-  - ''
+  - {t: ▽, type: trans}
   - ''
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -183,7 +183,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - ''
+  - {t: ▽, type: trans}
   - ''
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -215,18 +215,18 @@ layers:
   - {t: ▽, type: trans}
   - ''
   - ''
-  - ''
-  - ''
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - ''
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   - ''
+  - {t: ▽, type: trans}
   - ''
 combos:
 - p: [15, 16]
