@@ -98,7 +98,7 @@ layers:
   - {t: ▽, type: trans}
   - '['
   - ']'
-  - {t: APPLICATION, h: LEFT SHIFT}
+  - {t: ▽, type: trans}
   - ''
   - ''
   - {t: ▽, type: trans}
@@ -112,7 +112,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - ''
-  - {t: ▽, type: trans}
+  - APPLICATION
   - ''
   FN:
   - {t: ▽, type: trans}
