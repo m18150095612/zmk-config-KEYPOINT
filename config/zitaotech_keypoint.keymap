@@ -66,6 +66,16 @@
         };
     };
 
+    // NUM P: tap for P, double-tap for F9.
+    behaviors {
+        td_num_p: tap_dance_num_p_f9 {
+            compatible = "zmk,behavior-tap-dance";
+            #binding-cells = <0>;
+            tapping-term-ms = <230>;
+            bindings = <&kp P>, <&kp F9>;
+        };
+    };
+
     behaviors {
         td_fn_z: tap_dance_fn_shift_caps {
             compatible = "zmk,behavior-tap-dance";
@@ -208,7 +218,7 @@
         NUM {
             display-name = "NUM";
             bindings = <
-&trans      &td_num_q         &kp NUMBER_9  &kp NUMBER_8  &kp NUMBER_7  &kp MINUS     &trans     &trans     &trans    &trans    &trans        &trans
+&trans      &td_num_q         &kp NUMBER_9  &kp NUMBER_8  &kp NUMBER_7  &kp MINUS     &trans     &trans     &trans    &trans    &td_num_p        &trans
 &none      &kp SINGLE_QUOTE  &kp N6        &kp NUMBER_5  &kp N4        &kp EQUAL     &mkp RCLK  &mkp RCLK  &kp LEFT  &kp DOWN  &kp UP_ARROW  &kp RIGHT  &mt LEFT_WIN GRAVE  &none
 &none      &kp KP_DOT        &kp N3        &kp N2        &kp N1        &kp NUMBER_0  &trans     &trans     &trans    &trans    &trans        &trans     &kp LBKT           &kp RBKT  &mt LEFT_SHIFT K_APPLICATION  &none
 &none      &trans            &none        &trans        &trans        &trans        &trans     &trans     &trans    &trans    &trans        &none     &trans  &none
